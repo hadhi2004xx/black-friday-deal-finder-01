@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pricewatch — Black Friday Deal Finder 2026</title>
+<meta name="description" content="24 real Black Friday and Cyber Monday deals, checked 28 Nov 2026 at Amazon, Best Buy, Target and Walmart, each with an honest really-a-deal verdict.">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<header class="masthead">
+  <div class="masthead-inner">
+    <p class="kicker">BLACK FRIDAY · 27 NOV — CYBER MONDAY · 30 NOV 2026</p>
+    <h1>Pricewatch</h1>
+    <p class="tagline">A deal finder that checks the price first. 24 real deals, four stores, every one verified in this session — with an honest verdict on whether it is really a deal.</p>
+  </div>
+</header>
+
+<section id="stats" class="stats" aria-label="Finder summary"></section>
+
+<main>
+  <section id="compare-view" class="compare" aria-label="Same product at two stores"></section>
+
+  <section id="list-view" aria-label="Deals">
+    <div class="controls" role="search">
+      <label class="ctl ctl-search">Search
+        <input id="search" type="search" placeholder="Search a product, brand or store…" autocomplete="off">
+      </label>
+      <label class="ctl">Category
+        <select id="filter-category"></select>
+      </label>
+      <label class="ctl">Store
+        <select id="filter-store"></select>
+      </label>
+      <label class="ctl">Discount
+        <select id="filter-discount"></select>
+      </label>
+      <label class="ctl">Sort by
+        <select id="sort"></select>
+      </label>
+      <label class="ctl ctl-check"><input id="filter-newlow" type="checkbox"> New lows only</label>
+      <button id="reset-filters" type="button">Reset</button>
+    </div>
+    <p id="result-count" class="result-count" aria-live="polite"></p>
+    <div id="deal-list"></div>
+  </section>
+
+  <section id="detail-view" hidden aria-label="Deal detail"></section>
+
+  <section class="method" aria-label="How prices were checked">
+    <h2>How every price was checked</h2>
+    <p>Each deal on this page was found and checked by the finder&rsquo;s maker on <strong>28 Nov 2026, 02:00 UTC</strong>, by reading the price on the store&rsquo;s own product page (Best Buy and Walmart listings) or in a deals roundup that names the store and its price (9to5Toys, BeeBulletin, TradingView and store Black Friday releases for Amazon and Target prices). The source is named on every deal, and the &ldquo;usual&rdquo; price is the store&rsquo;s own list or comparable value, never a number invented here.</p>
+    <h3>What the verdict means</h3>
+    <ul>
+      <li><span class="verdict v-new-low">NEW LOW</span> — the lowest price reported for this product this season, or the deepest cut in its category.</li>
+      <li><span class="verdict v-strong">STRONG PRICE</span> — a genuine cut that beats the obvious alternatives (education pricing, gift-card offers, the other store).</li>
+      <li><span class="verdict v-routine">ROUTINE SALE</span> — a real discount, but one this product sees often, or a price matched elsewhere. Worth buying; not worth rushing.</li>
+    </ul>
+    <p>Prices move during Black Friday week and stock runs out. Confirm the price on the store page before you buy. Discounts are computed from the two prices shown: (usual − sale) ÷ usual.</p>
+  </section>
+</main>
+
+<footer>
+  <p>Pricewatch — an independent deal finder. Not affiliated with Amazon, Best Buy, Target, Walmart, or any brand listed. Store names and product names belong to their owners. Prices checked 28 Nov 2026, 02:00 UTC.</p>
+</footer>
+</body>
+</html>
